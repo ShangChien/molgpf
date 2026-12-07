@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "molgpf"
+version = "1.1.2"
+description = "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = "LGPL-3.0-only"
+license-files = ["LICENSE", "licenses/GPL-3.0.txt", "THIRD_PARTY_NOTICES.md"]
+keywords = [
+    "3d-molecular-generation",
+    "flow-matching",
+    "foundation-model",
+    "periodic-table",
+    "transition-metal-complexes",
+    "se3-equivariant",
+    "gvp",
+    "chemistry",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+authors = [
+    { name = "Shangqian Chen", email = "chenshangqian@dp.tech" },
+    { name = "Guojiang Zhao", email = "zhaogj@dp.tech" },
+    { name = "Jiawen Wang" },
+    { name = "Jiankun Wang", email = "wangjiankun@dp.tech" },
+    { name = "Hongshuai Wang", email = "wanghongshuai@dp.tech" },
+    { name = "Zhifeng Gao", email = "gaozf@dp.tech" },
+    { name = "Linfeng Zhang", email = "zhanglf@dp.tech" },
+]
+dependencies = [
+    "numpy>=1.26.0,<2.0.0",
+    "scipy>=1.11.0",
+    "torch>=2.5.0",
+    "rdkit>=2022.9.5",
+    "safetensors>=0.4.0",
+]
+
+[project.scripts]
+molgpf = "molgpf.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ShangChien/molgpf"
+Repository = "https://github.com/ShangChien/molgpf"
+Issues = "https://github.com/ShangChien/molgpf/issues"
+Releases = "https://github.com/ShangChien/molgpf/releases"
+Paper = "https://arxiv.org/abs/2612.00782"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src/molgpf",
+    "/tests",
+    "/README.md",
+    "/LICENSE",
+    "/licenses/GPL-3.0.txt",
+    "/THIRD_PARTY_NOTICES.md",
+    "/pyproject.toml",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/molgpf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]

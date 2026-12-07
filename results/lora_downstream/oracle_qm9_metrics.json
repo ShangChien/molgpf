@@ -1,0 +1,51 @@
+{
+  "dataset": "qm9",
+  "n_oracle_train": 59219,
+  "n_oracle_test": 6598,
+  "train_wall_sec": 252.46,
+  "n_gpus": 16,
+  "properties": {
+    "alpha": {
+      "holdout_mae": 0.49409,
+      "holdout_rmse": 0.77503,
+      "holdout_pearson_r": 0.9956,
+      "random_baseline_mae": 9.12938,
+      "unit": "Bohr^3"
+    },
+    "gap": {
+      "holdout_mae": 184.47363,
+      "holdout_rmse": 249.28923,
+      "holdout_pearson_r": 0.98102,
+      "random_baseline_mae": 1465.90601,
+      "unit": "meV"
+    },
+    "homo": {
+      "holdout_mae": 123.77782,
+      "holdout_rmse": 165.98164,
+      "holdout_pearson_r": 0.96205,
+      "random_baseline_mae": 660.05878,
+      "unit": "meV"
+    },
+    "lumo": {
+      "holdout_mae": 139.06288,
+      "holdout_rmse": 188.33647,
+      "holdout_pearson_r": 0.98895,
+      "random_baseline_mae": 1435.698,
+      "unit": "meV"
+    },
+    "mu": {
+      "holdout_mae": 0.15489,
+      "holdout_rmse": 0.25973,
+      "holdout_pearson_r": 0.98515,
+      "random_baseline_mae": 1.63334,
+      "unit": "D"
+    },
+    "cv": {
+      "holdout_mae": 0.19426,
+      "holdout_rmse": 0.25622,
+      "holdout_pearson_r": 0.99803,
+      "random_baseline_mae": 4.60496,
+      "unit": "cal/mol*K"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "tmqm",
+  "n_oracle_train": 39583,
+  "n_oracle_test": 4383,
+  "train_wall_sec": 717.65,
+  "n_gpus": 16,
+  "properties": {
+    "hl_gap": {
+      "holdout_mae": 0.3295,
+      "holdout_rmse": 0.45686,
+      "holdout_pearson_r": 0.86661,
+      "random_baseline_mae": 1.01179,
+      "unit": "eV"
+    },
+    "homo": {
+      "holdout_mae": 0.29275,
+      "holdout_rmse": 0.50491,
+      "holdout_pearson_r": 0.94086,
+      "random_baseline_mae": 1.57146,
+      "unit": "eV"
+    },
+    "dipole": {
+      "holdout_mae": 1.1885,
+      "holdout_rmse": 1.74137,
+      "holdout_pearson_r": 0.89292,
+      "random_baseline_mae": 4.29718,
+      "unit": "D"
+    },
+    "polarizability": {
+      "holdout_mae": 4.31003,
+      "holdout_rmse": 5.9472,
+      "holdout_pearson_r": 0.99863,
+      "random_baseline_mae": 128.91287,
+      "unit": "Bohr^3"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "arm_name": "qm9_base_lora",
+  "dataset": "qm9",
+  "preset": "standard",
+  "use_lora": true,
+  "n_parameters_total": 18666221,
+  "n_parameters_trainable": 5824688,
+  "trainable_pct": 31.2,
+  "train_gpu_hours": 3.5967,
+  "train_wall_sec": 809.25,
+  "steps": 2400,
+  "samples_seen": 1843200,
+  "oracle_holdout": {
+    "alpha": {
+      "holdout_mae": 0.49409,
+      "holdout_rmse": 0.77503,
+      "holdout_pearson_r": 0.9956,
+      "random_baseline_mae": 9.12938,
+      "unit": "Bohr^3"
+    },
+    "gap": {
+      "holdout_mae": 184.47363,
+      "holdout_rmse": 249.28923,
+      "holdout_pearson_r": 0.98102,
+      "random_baseline_mae": 1465.90601,
+      "unit": "meV"
+    },
+    "homo": {
+      "holdout_mae": 123.77782,
+      "holdout_rmse": 165.98164,
+      "holdout_pearson_r": 0.96205,
+      "random_baseline_mae": 660.05878,
+      "unit": "meV"
+    },
+    "lumo": {
+      "holdout_mae": 139.06288,
+      "holdout_rmse": 188.33647,
+      "holdout_pearson_r": 0.98895,
+      "random_baseline_mae": 1435.698,
+      "unit": "meV"
+    },
+    "mu": {
+      "holdout_mae": 0.15489,
+      "holdout_rmse": 0.25973,
+      "holdout_pearson_r": 0.98515,
+      "random_baseline_mae": 1.63334,
+      "unit": "D"
+    },
+    "cv": {
+      "holdout_mae": 0.19426,
+      "holdout_rmse": 0.25622,
+      "holdout_pearson_r": 0.99803,
+      "random_baseline_mae": 4.60496,
+      "unit": "cal/mol*K"
+    }
+  },
+  "evaluations": {
+    "cfg_1.5_heun_25": {
+      "alpha": {
+        "unit": "Bohr^3",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 4.12263,
+          "pearson_r": 0.84701,
+          "slope": 1.0483
+        },
+        "valid_only": {
+          "n": 491.0,
+          "mae": 4.08133,
+          "pearson_r": 0.84081,
+          "slope": 1.0396
+        },
+        "valid_connected_only": {
+          "n": 490.0,
+          "mae": 4.07923,
+          "pearson_r": 0.84116,
+          "slope": 1.0405
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.95898,
+          "valid_connected_rate": 0.95703,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 1.0,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.9471,
+          "min_dist_p50": 1.01541,
+          "min_dist_p95": 1.08683
+        },
+        "mol_per_sec_1gpu": 6.83,
+        "elapsed_sec": 74.99
+      },
+      "gap": {
+        "unit": "meV",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 709.55865,
+          "pearson_r": 0.74828,
+          "slope": 0.7893
+        },
+        "valid_only": {
+          "n": 500.0,
+          "mae": 708.05573,
+          "pearson_r": 0.74717,
+          "slope": 0.7873
+        },
+        "valid_connected_only": {
+          "n": 494.0,
+          "mae": 709.25568,
+          "pearson_r": 0.74505,
+          "slope": 0.7837
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.97656,
+          "valid_connected_rate": 0.96484,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 1.0,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.94378,
+          "min_dist_p50": 1.00451,
+          "min_dist_p95": 1.08309
+        },
+        "mol_per_sec_1gpu": 6.86,
+        "elapsed_sec": 74.69
+      },
+      "homo": {
+        "unit": "meV",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 425.12244,
+          "pearson_r": 0.66136,
+          "slope": 0.8116
+        },
+        "valid_only": {
+          "n": 501.0,
+          "mae": 417.56787,
+          "pearson_r": 0.6568,
+          "slope": 0.7946
+        },
+        "valid_connected_only": {
+          "n": 495.0,
+          "mae": 416.31351,
+          "pearson_r": 0.65449,
+          "slope": 0.7916
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.97852,
+          "valid_connected_rate": 0.9668,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 1.0,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.94686,
+          "min_dist_p50": 1.0123,
+          "min_dist_p95": 1.08454
+        },
+        "mol_per_sec_1gpu": 6.89,
+        "elapsed_sec": 74.26
+      },
+      "lumo": {
+        "unit": "meV",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 713.01196,
+          "pearson_r": 0.74534,
+          "slope": 0.8435
+        },
+        "valid_only": {
+          "n": 497.0,
+          "mae": 711.09595,
+          "pearson_r": 0.74673,
+          "slope": 0.8443
+        },
+        "valid_connected_only": {
+          "n": 492.0,
+          "mae": 713.66437,
+          "pearson_r": 0.74538,
+          "slope": 0.8449
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.9707,
+          "valid_connected_rate": 0.96094,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 1.0,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.94257,
+          "min_dist_p50": 1.002,
+          "min_dist_p95": 1.0817
+        },
+        "mol_per_sec_1gpu": 6.9,
+        "elapsed_sec": 74.22
+      },
+      "mu": {
+        "unit": "D",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 1.08745,
+          "pearson_r": 0.48849,
+          "slope": 0.4723
+        },
+        "valid_only": {
+          "n": 506.0,
+          "mae": 1.08454,
+          "pearson_r": 0.48763,
+          "slope": 0.4698
+        },
+        "valid_connected_only": {
+          "n": 502.0,
+          "mae": 1.08914,
+          "pearson_r": 0.4825,
+          "slope": 0.4641
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.98828,
+          "valid_connected_rate": 0.98047,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 1.0,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.94253,
+          "min_dist_p50": 1.01898,
+          "min_dist_p95": 1.08368
+        },
+        "mol_per_sec_1gpu": 6.92,
+        "elapsed_sec": 73.95
+      },
+      "cv": {
+        "unit": "cal/mol*K",
+        "all_samples": {
+          "n": 512.0,
+          "mae": 2.30789,
+          "pearson_r": 0.86474,
+          "slope": 1.1884
+        },
+        "valid_only": {
+          "n": 507.0,
+          "mae": 2.31854,
+          "pearson_r": 0.86412,
+          "slope": 1.1934
+        },
+        "valid_connected_only": {
+          "n": 496.0,
+          "mae": 2.29135,
+          "pearson_r": 0.85791,
+          "slope": 1.1782
+        },
+        "chem": {
+          "n_sampled": 512.0,
+          "valid_rate": 0.99023,
+          "valid_connected_rate": 0.96875,
+          "mask_leak_rate": 0.0,
+          "unique_valid_rate": 0.99803,
+          "valid_metal_complex_rate": 0.0,
+          "valid_coordinate_bond_rate": 0.0,
+          "n_distinct_valid_elements": 5.0,
+          "min_dist_p05": 0.94199,
+          "min_dist_p50": 0.99573,
+          "min_dist_p95": 1.0823
+        },
+        "mol_per_sec_1gpu": 6.9,
+        "elapsed_sec": 74.19
+      }
+    }
+  }
+}

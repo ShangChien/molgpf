@@ -1,0 +1,107 @@
+{
+  "run_name": "molgpf_k1_specialist_mu",
+  "world_size": 1,
+  "device_name": "NVIDIA A800-SXM4-80GB",
+  "total_steps": 12000,
+  "warmup_cond_steps": 0,
+  "batch_per_gpu": 256,
+  "global_batch_size": 256,
+  "samples_seen": 3072000,
+  "focus_prop": "mu",
+  "wall_hours": 1.0217,
+  "total_a800_gpu_hours": 1.0217,
+  "peak_vram_gb": 1.491,
+  "best_dev_ratio_vs_pmf": 1.5468,
+  "dev_eval_history": [
+    {
+      "step": 4000,
+      "samples_seen": 1024000,
+      "elapsed_hours": 0.338,
+      "mean_ratio_vs_pmf": 1.6414,
+      "per_prop": {
+        "mu": {
+          "prop": "mu",
+          "n_prompts": 250,
+          "solver": "euler",
+          "n_steps": 100,
+          "cfg_scale": 1.25,
+          "xyz_cfg_scale": 1.1,
+          "valid_pct": 95.2,
+          "connected_pct": 95.2,
+          "connected_neutral_pct": 95.2,
+          "uniqueness_pct": 99.58,
+          "mae": 1.018,
+          "rmse": 1.3344,
+          "pearson_r": 0.6161,
+          "slope": 0.588,
+          "n_evaluable": 238,
+          "conn_neutral_mae": 1.018,
+          "conn_neutral_pearson_r": 0.6161,
+          "mol_per_sec": 15.71,
+          "wall_sec": 15.91,
+          "peak_vram_gb": 1.494
+        }
+      }
+    },
+    {
+      "step": 8000,
+      "samples_seen": 2048000,
+      "elapsed_hours": 0.679,
+      "mean_ratio_vs_pmf": 1.6403,
+      "per_prop": {
+        "mu": {
+          "prop": "mu",
+          "n_prompts": 250,
+          "solver": "euler",
+          "n_steps": 100,
+          "cfg_scale": 1.25,
+          "xyz_cfg_scale": 1.1,
+          "valid_pct": 94.8,
+          "connected_pct": 94.8,
+          "connected_neutral_pct": 92.8,
+          "uniqueness_pct": 100.0,
+          "mae": 1.0173,
+          "rmse": 1.3374,
+          "pearson_r": 0.6324,
+          "slope": 0.6334,
+          "n_evaluable": 237,
+          "conn_neutral_mae": 1.0121,
+          "conn_neutral_pearson_r": 0.6394,
+          "mol_per_sec": 15.75,
+          "wall_sec": 15.87,
+          "peak_vram_gb": 1.491
+        }
+      }
+    },
+    {
+      "step": 12000,
+      "samples_seen": 3072000,
+      "elapsed_hours": 1.021,
+      "mean_ratio_vs_pmf": 1.5468,
+      "per_prop": {
+        "mu": {
+          "prop": "mu",
+          "n_prompts": 250,
+          "solver": "euler",
+          "n_steps": 100,
+          "cfg_scale": 1.25,
+          "xyz_cfg_scale": 1.1,
+          "valid_pct": 97.2,
+          "connected_pct": 96.8,
+          "connected_neutral_pct": 95.2,
+          "uniqueness_pct": 100.0,
+          "mae": 0.9593,
+          "rmse": 1.2511,
+          "pearson_r": 0.6924,
+          "slope": 0.6728,
+          "n_evaluable": 243,
+          "conn_neutral_mae": 0.9613,
+          "conn_neutral_pearson_r": 0.6619,
+          "mol_per_sec": 15.89,
+          "wall_sec": 15.74,
+          "peak_vram_gb": 1.491
+        }
+      }
+    }
+  ]
+}

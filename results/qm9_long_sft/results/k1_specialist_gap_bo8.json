@@ -1,0 +1,48 @@
+{
+  "sft_ckpt": "runs/k1_specialist_gap/best_dev_ema.pt",
+  "ckpt_step": 12000,
+  "ckpt_samples_seen": 3072000,
+  "eval_n": 1000,
+  "solver": "euler",
+  "n_steps": 80,
+  "stochasticity": 10.0,
+  "cat_temperature": 0.05,
+  "selected_cfg_per_prop": {
+    "gap": [
+      1.25,
+      1.1
+    ]
+  },
+  "official_single_property": {
+    "gap": {
+      "prop": "gap",
+      "n_prompts": 1000,
+      "best_of_k": 8,
+      "verifier": "train_rQM_v0_only_zero_leakage_GVP",
+      "solver": "euler",
+      "n_steps": 80,
+      "cfg_scale": 1.25,
+      "xyz_cfg_scale": 1.1,
+      "valid_pct": 100.0,
+      "connected_pct": 100.0,
+      "connected_neutral_pct": 100.0,
+      "uniqueness_pct": 99.7,
+      "mae": 181.4826,
+      "rmse": 244.5088,
+      "pearson_r": 0.9815,
+      "slope": 0.9832,
+      "n_evaluable": 1000,
+      "conn_neutral_mae": 181.4826,
+      "conn_neutral_pearson_r": 0.9815,
+      "mol_per_sec": 22.19,
+      "prompts_per_sec": 2.77,
+      "wall_sec": 360.5,
+      "peak_vram_gb": 2.307,
+      "published_pmf_mae": 390.98,
+      "audit_pmf_mae": 367.22,
+      "delta_vs_published_pmf_pct": -53.58
+    }
+  },
+  "joint_two_property": {},
+  "dev_cfg_tuning": {}
+}
